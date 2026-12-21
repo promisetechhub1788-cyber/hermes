@@ -13,6 +13,7 @@ soroban-sdk = { workspace = true }
 
 [dev-dependencies]
 soroban-sdk = { workspace = true, features = ["testutils"] }
+proptest = "1.4"
 
 [[test]]
 name = "auth_boundary"
@@ -29,3 +30,7 @@ path = "tests/err_stab.rs"
 [[test]]
 name = "proptest"
 path = "tests/proptest.rs"
+
+[[test]]
+name = "mutation_safety"
+path = "tests/mutation_safety.rs"

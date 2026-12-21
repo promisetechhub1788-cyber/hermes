@@ -23,6 +23,12 @@ pub enum DataKey {
     MinStake,
     /// Global maximum stake cap per validator (in stroops).
     MaxStake,
+    /// Whether the validator is participating in an active resolution round.
+    ActiveRound(soroban_sdk::Address),
+    /// Ordered list of currently registered validator addresses.
+    ValidatorList,
+    /// Monotonic sequence number for emitted validator lifecycle events.
+    EventNonce,
 }
 
 /// On-chain representation of a registered validator.

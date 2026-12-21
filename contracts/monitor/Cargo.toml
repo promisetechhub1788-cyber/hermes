@@ -26,3 +26,7 @@ path = "tests/auth_boundary.rs"
 [[test]]
 name = "err_stab"
 path = "tests/err_stab.rs"
+
+[[test]]
+name = "sequence_replay"
+path = "tests/sequence_replay.rs"
